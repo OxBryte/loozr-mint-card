@@ -1,0 +1,14 @@
+ :root {
+   font-family: 'Poppins', sans-serif;
+ }
+
+ .nws-modal-wrapper {
+  z-index: 1500 !important;
+ }
+
+
+ @tailwind base;
+ @tailwind components;
+ @tailwind utilities;
+
+ 
